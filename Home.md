@@ -1,11 +1,21 @@
 Welcome to the FRC3620_2019_Doug_TrainingRobot_VSCode wiki!
 
+# Work Sessions
+
+## At the start of the work session
+* Make sure you are on the correct branch.
+* Do a pull. 
+## At the end of a work session
+* Commit your work. Make sure that your name is on the commit.
+* Push your work.  Make sure that your name is on the commit on the push.
+
 # Writing new code
 
-* If you need to add a command, make a copy of the _EmptyCommand class and rename it to your liking. You will need to fix the class name, the name of the contructor, and the file name (they all need to match).
+
 * If you need to add a subsystem:
     * make a copy of an existing subsystem and renaming it to your liking. You will need to fix the class name, the name of the contructor, and the file name (they all need to match). 
     * you will need to add the declaration for the new subsystem to Robot.java, and you will need to instantiate the new subsystem inside the robotInit() method in Robot.java.
+* If you need to add a command, make a copy of the _EmptyCommand class and rename it to your liking. You will need to fix the class name, the name of the contructor, and the file name (they all need to match).
 
 # Naming conventions:
 
@@ -23,14 +33,6 @@ Welcome to the FRC3620_2019_Doug_TrainingRobot_VSCode wiki!
 * Do not just print out numbers to System.out. Finding the print statements later is difficult.
 * We have good event logging. You don’t need to put System.out.printlns in. You can do log significant events and data in code, and turn the ones you want on and off relatively easily. See the section on logging.
 
-# Work Sessions
-
-## At the start of the work session
-* Make sure you are on the correct branch.
-* Do a pull. 
-## At the end of a work session
-* Commit your work. Make sure that your name is on the commit.
-* Push your work.  Make sure that your name is on the commit on the push.
 
 # Logging
 
