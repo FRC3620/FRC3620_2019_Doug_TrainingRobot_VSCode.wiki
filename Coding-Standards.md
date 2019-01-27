@@ -1,7 +1,7 @@
 # Naming conventions:
 
-* Class names start with capitals.
-* Variables and method names start with lower case.
+* Class names start with capitals, then are camel cased (`FooCommand`).
+* Variables and method names start with lower case, then are camelcased (`turnOffLaser`).
 * Subsystems’ class name should end with “Subsystem”.
 * Commands’ class name  should end with “Command”.
 * Command names should be unambiguous (“MoveElevatorUpCommand” is better than “MoveUpCommand”).
