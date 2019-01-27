@@ -1,10 +1,8 @@
-# Welcome to the FRC3620_2019_Doug_TrainingRobot_VSCode wiki!
-
-## Things You Really Need to Know Everyday
+# Things You Really Need to Know Everyday
 * _**[[Things to do in every work session]]**_
 * [[Coding Standards]]
 
-## Information You Need to Look at a Lot
+# Information You Need to Look at a Lot
 * Average Joes' Code
     * [Training Robot Code](https://github.com/FRC3620/FRC3620_2019_Doug_TrainingRobot_VSCode)
     * [2018 Code](https://github.com/FRC3620/FRC3620_2018_CoffeePi)
@@ -23,7 +21,7 @@
         * [SPARK MAX Programming Javadocs](http://www.revrobotics.com/content/sw/max/sw-docs/java/com/revrobotics/package-summary.html)
         * [SPARK MAX User's Manual](http://www.revrobotics.com/sparkmax-users-manual/)
 
-## How to...
+# How to...
 * [[Adding a Subsystem]]
 * [[Adding a Command]]
 
