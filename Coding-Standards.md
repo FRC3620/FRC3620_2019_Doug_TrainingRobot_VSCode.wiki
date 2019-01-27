@@ -12,4 +12,4 @@
 
 # Logging
 * Do not just print out numbers to System.out. Finding the print statements later is difficult.
-* We have good event logging. You don’t need to put System.out.printlns in. You can do log significant events and data in code, and turn the ones you want on and off relatively easily. See the section on [[Logging]].
+* We have good event logging. You don’t need to put System.out.printlns in. You can log significant events and data in code, and turn the ones you want on and off relatively easily. See the section on [[Logging]].
