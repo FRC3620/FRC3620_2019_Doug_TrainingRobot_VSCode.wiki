@@ -13,6 +13,9 @@ import edu.wpi.first.wpilibj.command.Command;
 public class _EmptyCommand extends Command {
     
     Logger logger = EventLogging.getLogger(getClass(), Level.INFO);
+    //                                                 ^^^^^^^^^^
+    // change this to Level.DEBUG if you want the output from the 
+    // logger.debug() call to show up.
 
     public _EmptyCommand() {
         // Use requires() here to declare subsystem dependencies
